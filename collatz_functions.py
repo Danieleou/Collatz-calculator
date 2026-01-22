@@ -11,7 +11,7 @@ class Collatz:
         return self.path
     
     def next(self, n):
-        if n%2==0:
+        if n%2 == 0:
             return n//2
         else:
             return 3*n + 1
@@ -22,5 +22,5 @@ class Collatz:
     def max_path_collantz(self):
         return max(self.path_collatz())
     
-    def lenght_path_collatz(self):
+    def length_path_collatz(self):
         return len(self.path_collatz())
